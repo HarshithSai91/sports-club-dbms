@@ -39,7 +39,7 @@ The numbering reflects the order in which concepts are introduced — each modul
 
 ```bash
 # 1. Clone and enter
-git clone <your-repo-url>.git
+git clone https://github.com/HarshithSai91/sports-club-dbms.git
 cd sports-club-dbms
 
 # 2. Install dependencies
@@ -90,4 +90,3 @@ sports-club-dbms/
 - Module 03's `app.py` is the entry point for the REST API. The blueprint-based structure under `routes/` keeps each resource isolated (`auth`, `members`, `players`, `coaches`, `teams`, `facilities`, `bookings`, `equipment`, `events`, `attendance`, `complaints`, `stats`, `admin`).
 - Module 05 demos ACID in action via a simple UI — open it in two browser tabs to see transaction isolation behavior.
 - Module 06 demonstrates query routing across shards; `tests/verify_sharding.py` exercises the router.
-
